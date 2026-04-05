@@ -4,4 +4,4 @@ joke = pyjokes.get_joke()
 
 print(joke)
 
-# REPL (RWAD EPALOATE PRINT LOOP)
+# REPL (RWAD EVALUATE PRINT LOOP)
